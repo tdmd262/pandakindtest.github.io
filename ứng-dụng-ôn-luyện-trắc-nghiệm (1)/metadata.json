@@ -1,0 +1,5 @@
+{
+  "name": "Ứng dụng Ôn luyện Trắc nghiệm",
+  "description": "Một ứng dụng web để tạo, quản lý và thực hành các câu hỏi trắc nghiệm theo môn học, cũng như tạo và làm các bài kiểm tra có tính giờ.",
+  "requestFramePermissions": []
+}

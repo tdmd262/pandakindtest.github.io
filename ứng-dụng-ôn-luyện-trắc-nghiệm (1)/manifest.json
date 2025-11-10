@@ -1,0 +1,28 @@
+{
+  "short_name": "QuizMaster",
+  "name": "QuizMaster - Ôn Luyện Trắc Nghiệm",
+  "description": "Một ứng dụng web để tạo, quản lý và thực hành các câu hỏi trắc nghiệm theo môn học, cũng như tạo và làm các bài kiểm tra có tính giờ.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#111827"
+}
